@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Convert Air Assistência",
+  "short_name": "ConvertAir",
+  "description": "Gestão de clientes, ordens de serviço, agenda, orçamentos e financeiro.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f7fb",
+  "theme_color": "#101828",
+  "icons": [
+    {
+      "src": "./icone-convertair-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icone-convertair-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

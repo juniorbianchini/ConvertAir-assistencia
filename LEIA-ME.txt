@@ -1,0 +1,19 @@
+CONVERT AIR ASSISTÊNCIA — PACOTE PWA GRATUITO
+
+Conteúdo:
+- index.html: aplicativo atual com a logo Convert Air incorporada
+- manifest.webmanifest: identificação e ícones para instalação
+- sw.js: cache dos arquivos do aplicativo para abrir offline após a primeira visita
+- icone-convertair-192.png e icone-convertair-512.png: ícones do app
+
+TESTE LOCAL:
+Abra index.html no navegador para testar as funções. A abertura por arquivo local não habilita a instalação PWA nem o service worker.
+
+INSTALAÇÃO COMO APP (GRÁTIS):
+Para instalar como PWA, os arquivos precisam estar publicados em um endereço HTTPS. GitHub Pages pode hospedar gratuitamente arquivos estáticos. Depois de publicar, abra o endereço no Chrome do Android, toque no menu ⋮ e escolha “Instalar app” ou “Adicionar à tela inicial”.
+
+PRIVACIDADE E SEGURANÇA:
+Os dados de clientes e serviços continuam no armazenamento local do navegador deste aparelho (localStorage). O cache offline guarda apenas os arquivos do app, não sincroniza nem protege os dados do usuário. Ainda não existe criptografia local, bloqueio por senha ou backup automático criptografado. Faça backups manuais e mantenha o aparelho protegido. Não publique dados de clientes no repositório ou nos arquivos do site.
+
+CUSTO:
+Este pacote não exige assinatura. A hospedagem HTTPS para PWA pode ser feita gratuitamente em serviço estático como GitHub Pages, sujeito às regras e limites do provedor.
